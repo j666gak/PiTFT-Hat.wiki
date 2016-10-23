@@ -1,4 +1,4 @@
-Welcome to the Pi_Screen wiki!
+Welcome to the PiTFT Hat wiki!
 
 
 # Links
