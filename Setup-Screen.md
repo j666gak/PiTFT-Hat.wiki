@@ -62,5 +62,3 @@ Replace values with the settings below
 **Run command** `sudo reboot`
 <p>
 <p>
-# **Sources** 
-http://ukonline2000.com/?p=912
